@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+/TorSite.exe
+/TorSite-*.exe
+*.zip
+TorSite.json
+system_proxy_backup.json
+system_proxy_applied.json
