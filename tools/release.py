@@ -160,6 +160,11 @@ def git_release(version: str, push: bool) -> None:
 
 
 def main() -> int:
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
     parser = argparse.ArgumentParser(description="TorSite release helper")
     subparsers = parser.add_subparsers(dest="command", required=True)
 
